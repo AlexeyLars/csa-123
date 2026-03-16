@@ -76,6 +76,12 @@ const renderCart = () => {
   cartTotal.textContent = "Итого: " + calculateTotal() + " руб.";
 };
 
+const savedCart = localStorage.getItem("cart");
+if (savedCart) {
+  cart = JSON.parse(savedCart);
+  renderCart();
+}
+
 btnPay.addEventListener("click", () => {
   if (cart.length === 0) {
     alert("Корзина пуста!");
