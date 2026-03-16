@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Каталог — ЗооМир</title>
+  <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+  <h1>🐾 ЗооМир</h1>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Главная</a></li>
+      <li><a href="catalog.html">Каталог товаров</a></li>
+    </ul>
+  </nav>
+
+  <hr>
+
+  <h2>Каталог</h2>
+
+  <div class="filter-bar">
+    <label for="category-filter">Фильтр по категории:</label>
+    <select id="category-filter">
+      <option value="all">Все товары</option>
+      <option value="food">Корм</option>
+      <option value="accessories">Аксессуары</option>
+    </select>
+  </div>
+
+  <div id="product-list">
+
+    <div class="product" data-category="food" data-price="1850" data-name="Корм для собак Royal Canin Adult">
+      <img src="https://placedog.net/150/150?id=1" alt="Корм для собак" width="150" height="150">
+      <br>
+      <a href="item1.html">Корм для собак Royal Canin Adult</a>
+      <br>
+      <span class="product-price">1 850 руб.</span>
+      <br>
+      <button class="btn-add">Добавить в корзину</button>
+    </div>
+
+    <div class="product" data-category="accessories" data-price="650" data-name="Когтеточка для кошек «Столбик Люкс»">
+      <img src="https://placecats.com/150/150" alt="Когтеточка для кошек" width="150" height="150">
+      <br>
+      <a href="item2.html">Когтеточка для кошек «Столбик Люкс»</a>
+      <br>
+      <span class="product-price">650 руб.</span>
+      <br>
+      <button class="btn-add">Добавить в корзину</button>
+    </div>
+
+    <div class="product" data-category="accessories" data-price="320" data-name="Поводок нейлоновый «Актив»">
+      <img src="https://placedog.net/150/150?id=5" alt="Поводок для собак" width="150" height="150">
+      <br>
+      <a href="item3.html">Поводок нейлоновый «Актив»</a>
+      <br>
+      <span class="product-price">320 руб.</span>
+      <br>
+      <button class="btn-add">Добавить в корзину</button>
+    </div>
+
+  </div>
+
+  <hr>
+
+  <div id="cart-section">
+    <h2>🛒 Корзина</h2>
+    <ul id="cart-list"></ul>
+    <p id="cart-total">Итого: 0 руб.</p>
+    <button id="btn-pay">Оплатить</button>
+  </div>
+
+  <hr>
+
+  <footer>
+    <p><small>&copy; 2026 ЗооМир. Все права защищены.</small></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

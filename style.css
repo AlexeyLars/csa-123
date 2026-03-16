@@ -1,0 +1,152 @@
+body {
+  background-color: rgb(240, 248, 235);
+  font-family: Arial, sans-serif;
+  margin: 20px 40px;
+}
+
+nav ul {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  color: rgb(46, 125, 50);
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  font-style: normal;
+}
+
+nav ul li a:hover {
+  color: rgb(27, 94, 32);
+  text-decoration: underline;
+}
+
+.item-heading {
+  color: black;
+  font-size: 18px;
+  font-weight: 400;
+  background-color: rgb(220, 237, 200);
+  padding: 6px 10px;
+  border-radius: 4px;
+}
+
+.item-short {
+  color: rgb(69, 90, 100);
+  font-size: 14px;
+  font-style: italic;
+  line-height: 16px;
+}
+
+.item-description {
+  color: rgb(33, 33, 33);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 24px;
+  text-align: left;
+}
+
+.item-specs {
+  font-size: 15px;
+  color: rgb(55, 71, 79);
+  line-height: 22px;
+  list-style-image: url(img/marker.svg);
+  padding-left: 24px;
+}
+
+/* ===== ПОДВАЛ ===== */
+footer {
+  margin-top: 30px;
+  border-top: 1px solid #ccc;
+  padding-top: 8px;
+}
+
+/* ===== КАТАЛОГ — ТОВАРЫ ===== */
+.filter-bar {
+  margin-bottom: 16px;
+}
+
+.filter-bar label {
+  font-size: 15px;
+  font-weight: bold;
+  color: rgb(46, 125, 50);
+  margin-right: 8px;
+}
+
+.filter-bar select {
+  font-size: 14px;
+  padding: 4px 8px;
+}
+
+.product {
+  display: inline-block;
+  vertical-align: top;
+  margin: 10px 20px 10px 0;
+  padding: 10px;
+  background-color: rgb(255, 255, 255);
+  border: 1px solid rgb(200, 230, 201);
+  border-radius: 6px;
+  text-align: center;
+}
+
+.product-price {
+  font-weight: bold;
+  color: rgb(46, 125, 50);
+  font-size: 15px;
+}
+
+.btn-add {
+  margin-top: 8px;
+  padding: 6px 14px;
+  background-color: rgb(46, 125, 50);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.btn-add:hover {
+  background-color: rgb(27, 94, 32);
+}
+
+/* ===== КОРЗИНА ===== */
+#cart-section {
+  margin-top: 20px;
+}
+
+#cart-list {
+  list-style: none;
+  padding: 0;
+}
+
+#cart-list li {
+  padding: 6px 0;
+  font-size: 15px;
+  border-bottom: 1px solid #ddd;
+}
+
+#cart-total {
+  font-size: 16px;
+  font-weight: bold;
+  color: rgb(33, 33, 33);
+  margin-top: 10px;
+}
+
+#btn-pay {
+  padding: 8px 20px;
+  background-color: rgb(46, 125, 50);
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: bold;
+}
+
+#btn-pay:hover {
+  background-color: rgb(27, 94, 32);
+}
