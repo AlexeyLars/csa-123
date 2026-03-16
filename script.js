@@ -1,5 +1,9 @@
 let cart = [];
 
+const saveCart = () => {
+  localStorage.setItem("cart", JSON.stringify(cart));
+};
+
 const addButtons = document.querySelectorAll(".btn-add");
 
 const cartList = document.querySelector("#cart-list");
@@ -28,6 +32,7 @@ categoryFilter.addEventListener("change", filterProducts);
 const addToCart = (product) => {
   cart.push(product);
   renderCart();
+  saveCart();
 };
 
 addButtons.forEach(button => {
@@ -49,6 +54,7 @@ const calculateTotal = () => {
 const removeFromCart = (index) => {
   cart.splice(index, 1);
   renderCart();
+  saveCart();
 };
 
 const renderCart = () => {
@@ -79,4 +85,5 @@ btnPay.addEventListener("click", () => {
   alert("Оплата прошла успешно! Спасибо за покупку в ЗооМир 🐾");
   cart = [];
   renderCart();
+  saveCart();
 });
